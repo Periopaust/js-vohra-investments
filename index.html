@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JS Vohra Investments Pty Ltd</title>
+<meta name="description" content="JS Vohra Investments Pty Ltd is a private investment holding company based in Australia.">
+<style>
+  :root {
+    --ink: #1c2230;
+    --ink-soft: #4a5266;
+    --line: #e4e6ec;
+    --paper: #ffffff;
+    --paper-soft: #f7f8fa;
+    --accent: #1c2230;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+  header {
+    padding: 40px 0 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  nav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 24px;
+  }
+  nav a:hover { color: var(--ink); }
+
+  .hero {
+    padding: 88px 0 56px;
+  }
+  .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    margin: 0 0 18px;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+  }
+  .lede {
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 54ch;
+    margin: 0;
+  }
+
+  section {
+    padding: 48px 0;
+    border-top: 1px solid var(--line);
+  }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    margin: 0 0 20px;
+    font-weight: 600;
+  }
+  .about p {
+    font-size: 16px;
+    color: var(--ink);
+    max-width: 62ch;
+    margin: 0 0 16px;
+  }
+  .about p:last-child { margin-bottom: 0; }
+
+  .facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 32px;
+  }
+  .fact dt {
+    font-size: 12px;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0 0 4px;
+  }
+  .fact dd {
+    font-size: 15px;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .contact a {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--ink);
+  }
+  .contact p {
+    font-size: 16px;
+    color: var(--ink-soft);
+    max-width: 56ch;
+  }
+
+  footer {
+    padding: 32px 0 56px;
+    border-top: 1px solid var(--line);
+  }
+  footer p {
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+
+  @media (max-width: 560px) {
+    h1 { font-size: 30px; }
+    .hero { padding: 56px 0 40px; }
+    .facts { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#top">JS Vohra Investments</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+
+    <section class="hero" id="top">
+      <p class="eyebrow">Private Investment Holding Company &middot; Australia</p>
+      <h1>JS Vohra Investments Pty Ltd</h1>
+      <p class="lede">
+        A privately held investment company managing a portfolio of assets on behalf of its principals.
+      </p>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About Us</h2>
+      <p>
+        JS Vohra Investments Pty Ltd is a private investment holding company based in Australia.
+        The company holds and manages investments across a range of asset classes on behalf of its principals.
+      </p>
+      <p>
+        As a privately held entity, JS Vohra Investments does not offer products or services to the public
+        and does not solicit external investment.
+      </p>
+
+      <dl class="facts">
+        <div class="fact">
+          <dt>Entity type</dt>
+          <dd>Proprietary Limited Company (Pty Ltd)</dd>
+        </div>
+        <div class="fact">
+          <dt>Jurisdiction</dt>
+          <dd>Australia</dd>
+        </div>
+        <div class="fact">
+          <dt>ACN / ABN</dt>
+          <dd>To be added on registration</dd>
+        </div>
+        <div class="fact">
+          <dt>Status</dt>
+          <dd>Active</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p>
+        For enquiries, please contact
+        <a href="mailto:info@jsvohrainvestments.com.au">info@jsvohrainvestments.com.au</a>.
+      </p>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 JS Vohra Investments Pty Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
